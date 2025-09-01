@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link Analytics</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 2em;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Link Analytics</h1>
+
+    <div class="data-point">
+        <strong>Original URL : </strong>
+        <code> {{ url_data.long_url }} </code>
+    </div>
+
+    <div class="data-point">
+        <strong>Short URL : </strong>
+        <code> {{ request.host_url }} </code>
+    </div>
+
+    <div class="data-point">
+        <strong>Total Clicks : </strong>
+        <p class="clicks-highlight"> {{ url_data.clicks }} </p>
+    </div>
+
+    <div class="data-point">
+        <strong>Created On : </strong>
+        <p> {{ url_data.crated_at.strftime('%Y-%m-%d %H:%M:%S') }} UTC </p>
+    </div>
+
+
+</body>
+
+</html>
